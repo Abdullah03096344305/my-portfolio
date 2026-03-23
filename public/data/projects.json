@@ -1,0 +1,31 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "AI Powered Code Documentation Generator",
+      "category": "AI / Machine Learning (FYP)",
+      "image": "/images/work/DocMate.png",
+      "type": "code",
+      "link": "fyp-doc-mate.vercel.app",
+      "description": "DocMate summarizes your Python projects using AI. It generates function docstrings, READMEs with architecture overviews, and interactive Mermaid UML diagrams automatically. With a secure Supabase-powered REST API and rate limiting, it’s built to plug directly into your professional workflow."
+    },
+    {
+      "id": 2,
+      "title": "Peach Tree",
+      "category": "Full Stack Development",
+      "image": "/images/work/PeachTree.png",
+      "type": "code",
+      "link": "https://github.com/Abdullah03096344305/PEACH-TREE-ON-CLOUD",
+      "description": "This Inventory Management System (IMS) is designed to streamline operations for small businesses by providing real-time inventory tracking, product management, and data analytics. The goal is to improve efficiency, reduce costs, and enhance customer satisfaction through better inventory control."
+    },
+    {
+      "id": 3,
+      "title": "Pharmacy Website Design",
+      "category": "UI/UX Design",
+      "image": "/images/work/PharmacyWebsite.png",
+      "type": "design",
+      "link": "https://dribbble.com/shots/27202366-Pharmacy-Website-Design",
+      "description": "A clean, minimalist Pharmacy website design focused on user ergonomics and data visualization."
+    }
+  ]
+}
